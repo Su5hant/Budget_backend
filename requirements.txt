@@ -1,0 +1,25 @@
+# Core FastAPI dependencies
+fastapi
+uvicorn
+starlette
+
+SQLAlchemy
+psycopg2-binary
+
+passlib[bcrypt]
+python-jose[cryptography]
+bcrypt
+
+pydantic
+pydantic-settings
+email-validator
+
+# Utilities
+python-dotenv
+python-multipart
+
+typing-extensions
+annotated-types
+anyio
+
+httpx
